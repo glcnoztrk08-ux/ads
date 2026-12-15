@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OrthoLine | Uzman Ortodonti ve Şeffaf Plak Kliniği</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Üst Menü -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Ortho<span>Line</span></a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#tedaviler">Tedavi Yöntemleri</a>
+                <a href="#teknoloji">3D Teknoloji</a>
+                <a href="#surec">Tedavi Süreci</a>
+                <a href="#uzmanlar">Uzmanlarımız</a>
+                <a href="#sss">SSS</a>
+                <a href="#randevu" class="btn btn-primary nav-btn">Ücretsiz Analiz Al</a>
+            </nav>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç">☰</button>
+        </div>
+    </header>
+
+    <!-- Hero Bölümü -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="badge">Dijital Ortodonti & Şeffaf Plak Merkezi</span>
+                <h1>İdeal Diş Dizilimi ve Özgür Gülüşler İçin Modern Ortodonti</h1>
+                <p>3D ağız içi dijital tarama ile tedavi bitimindeki gülüşünüzü daha ilk günden görün. Şeffaf plaklar, estetik porselen braketler ve kişiye özel ortodontik çözümlerle her yaşta sağlıklı kapanışa kavuşun.</p>
+                <div class="hero-actions">
+                    <a href="#randevu" class="btn btn-primary">Ortodonti Muayenesi Planla</a>
+                    <a href="#tedaviler" class="btn btn-outline">Yöntemleri İncele</a>
+                </div>
+                <div class="hero-stats">
+                    <div><strong>4.500+</strong><span>Tamamlanan Vaka</span></div>
+                    <div><strong>3D</strong><span>Dijital Simülasyon</span></div>
+                    <div><strong>%99</strong><span>Hasta Memnuniyeti</span></div>
+                </div>
+            </div>
+            <div class="hero-media">
+                <img src="images/hero-ortodonti.png" alt="OrthoLine Dijital Ortodonti Tedavisi" class="hero-img">
+                <div class="floating-card">
+                    <strong>İlk Görüşmede 3D Simülasyon</strong>
+                    <span>Ölçü kaşığı olmadan saniyeler içinde dijital tarama</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ortodontik Tedavi Yöntemleri -->
+    <section id="tedaviler" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Tedavi Seçeneklerimiz</span>
+                <h2>Her Yaşa ve İhtiyaca Özel Ortodonti</h2>
+                <p>Yaşam tarzınıza ve diş yapınıza en uygun ortodontik yaklaşımı uzman hekimlerimizle birlikte belirleyin.</p>
+            </div>
+            <div class="services-grid">
+                <article class="service-card">
+                    <img src="images/seffaf-plak.png" alt="Şeffaf Plak Tedavisi" class="card-img">
+                    <div class="card-body">
+                        <h3>Şeffaf Plak (Invisalign)</h3>
+                        <p>Tel ve braket görünümü olmadan, yemek yerken ve diş fırçalarken çıkarılabilen kişiye özel şeffaf plaklarla konforlu düzeltme.</p>
+                    </div>
+                </article>
+                <article class="service-card">
+                    <img src="images/metal-porselen-braket.png" alt="Porselen ve Metal Braketler" class="card-img">
+                    <div class="card-body">
+                        <h3>Porselen & Safir Braketler</h3>
+                        <p>Diş rengiyle bütünleşen yarı saydam estetik braketler ve hızlı sonuç veren yeni nesil kapaklı (self-ligating) sistemler.</p>
+                    </div>
+                </article>
+                <article class="service-card">
+                    <img src="images/lingual-ortodonti.png" alt="Lingual Ortodonti" class="card-img">
+                    <div class="card-body">
+                        <h3>Lingual (İçten) Ortodonti</h3>
+                        <p>Dişlerin ön yüzeyine değil arka yüzeyine yerleştirilen özel üretim braketlerle dışarıdan tamamen görünmeyen sabit tedavi.</p>
+                    </div>
+                </article>
+                <article class="service-card">
+                    <img src="images/cocuk-ortodonti.png" alt="Çocuk Ortodontisi" class="card-img">
+                    <div class="card-body">
+                        <h3>Çocuklarda Erken Dönem Ortodonti</h3>
+                        <p>7 yaşından itibaren süt ve daimi dişlenme takibi, yer tutucular ve zararlı alışkanlık kırıcı apareylerle koruyucu yaklaşım.</p>
+                    </div>
+                </article>
+                <article class="service-card">
+                    <img src="images/cene-ortopedisi.png" alt="Çene Ortopedisi" class="card-img">
+                    <div class="card-body">
+                        <h3>Çene Ortopedisi & Kapanış Bozuklukları</h3>
+                        <p>Alt ve üst çene darlığı, derin kapanış veya çapraz kapanış problemlerinin büyüme döneminde fonksiyonel apareylerle düzeltilmesi.</p>
+                    </div>
+                </article>
+                <article class="service-card">
+                    <img src="images/dijital-3d-tarama.png" alt="Pekiştirme Tedavisi" class="card-img">
+                    <div class="card-body">
+                        <h3>Retainer & Pekiştirme Tedavisi</h3>
+                        <p>Tedavi sonrasında elde edilen kusursuz diş diziliminin ömür boyu korunması için görünmez sabit teller ve gece plakları.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3D Teknoloji Bölümü -->
+    <section id="teknoloji" class="section">
+        <div class="container tech-grid">
+            <div class="tech-media">
+                <img src="images/dijital-3d-tarama.png" alt="3D Ağız İçi Dijital Tarama" class="tech-img">
+            </div>
+            <div class="tech-text">
+                <span class="subtitle">Dijital İş Akışı</span>
+                <h2>Geleneksel Ölçülere Veda Edin: 3D Ağız İçi Tarayıcı</h2>
+                <p>Kliniğimizde tüm ortodontik planlamalar yüksek çözünürlüklü optik tarayıcılarla yapılır. Sadece 2 dakikada dişlerinizin 3 boyutlu dijital modeli oluşturulur.</p>
+                <ul class="check-list">
+                    <li>✔ Bulantı refleksi yaratmayan temassız dijital tarama</li>
+                    <li>✔ Tedavi sonunda dişlerinizin alacağı görünümün 3D önizlemesi</li>
+                    <li>✔ Mikron hassasiyetinde üretilen kişiye özel şeffaf plaklar</li>
+                    <li>✔ Daha kısa koltuk süresi ve daha az kontrol randevusu</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tedavi Süreci -->
+    <section id="surec" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Adım Adım Gülüşünüz</span>
+                <h2>Ortodonti Tedavi Süreci Nasıl İşler?</h2>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <span class="step-num">01</span>
+                    <h3>Muayene & 3D Tarama</h3>
+                    <p>Panoramik/sefalometrik röntgen ve 3D ağız içi tarama ile çene ve diş yapınız detaylı analiz edilir.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-num">02</span>
+                    <h3>Kişisel Tedavi Planı</h3>
+                    <p>Şeffaf plak veya braket seçenekleri, tahmini tedavi süresi ve dijital simülasyon sizinle paylaşılır.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-num">03</span>
+                    <h3>Aktif Düzeltme Dönemi</h3>
+                    <p>4–8 haftalık periyotlarla yapılan konforlu kontrollerle dişleriniz hedef pozisyonuna güvenle taşınır.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-num">04</span>
+                    <h3>Pekiştirme & Koruma</h3>
+                    <p>İdeal kapanış sağlandıktan sonra koruyucu retainer uygulamasıyla yeni gülüşünüz kalıcı hale getirilir.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Uzmanlarımız -->
+    <section id="uzmanlar" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Ortodonti Kadromuz</span>
+                <h2>Alanında Uzman Hekimlerimiz</h2>
+            </div>
+            <div class="doctors-grid">
+                <div class="doctor-card">
+                    <img src="images/uzman-elif.png" alt="Uzm. Dt. Elif Karahan" class="doctor-img">
+                    <div class="doctor-body">
+                        <h3>Uzm. Dt. Elif Karahan</h3>
+                        <span>Ortodonti Uzmanı • Şeffaf Plak Sertifikalı</span>
+                        <p>14 yıllık deneyimiyle erişkin ortodontisi ve şeffaf plak tedavilerinde 2.000'in üzerinde vaka tamamlamıştır.</p>
+                    </div>
+                </div>
+                <div class="doctor-card">
+                    <img src="images/uzman-can.png" alt="Uzm. Dt. Can Öztürk" class="doctor-img">
+                    <div class="doctor-body">
+                        <h3>Uzm. Dt. Can Öztürk</h3>
+                        <span>Ortodonti & Çene Ortopedisi Uzmanı</span>
+                        <p>Çocuklarda erken dönem çene gelişimi ve fonksiyonel ortopedik tedaviler üzerine uzmanlaşmıştır.</p>
+                    </div>
+                </div>
+                <div class="doctor-card">
+                    <img src="images/uzman-selin.png" alt="Uzm. Dt. Selin Aydın" class="doctor-img">
+                    <div class="doctor-body">
+                        <h3>Uzm. Dt. Selin Aydın</h3>
+                        <span>Ortodonti Uzmanı • Lingual Sistemler</span>
+                        <p>Görünmeyen lingual ortodonti ve gülüş estetiği odaklı multidisipliner tedaviler yürütmektedir.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SSS -->
+    <section id="sss" class="section bg-light">
+        <div class="container narrow">
+            <div class="section-header">
+                <span class="subtitle">Merak Edilenler</span>
+                <h2>Sıkça Sorulan Sorular</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">Ortodonti tedavisi için yaş sınırı var mıdır? <span>+</span></button>
+                    <div class="faq-answer"><p>Hayır. Diş ve diş eti dokuları sağlıklı olduğu sürece 7 yaşından 70 yaşına kadar her bireyde ortodontik tedavi güvenle uygulanabilir.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Şeffaf plaklar günde kaç saat takılmalıdır? <span>+</span></button>
+                    <div class="faq-answer"><p>İdeal ve planlanan sürede sonuç alabilmek için şeffaf plakların yemek yeme ve diş fırçalama dışındaki zamanlarda günde ortalama 20–22 saat takılması gerekir.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Ortodonti tedavisi ortalama ne kadar sürer? <span>+</span></button>
+                    <div class="faq-answer"><p>Hafif çapraşıklıklarda 4–8 ay içinde sonuç alınabilirken, kapsamlı kapanış düzeltmelerinde tedavi süresi genellikle 12–20 ay arasında değişmektedir.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Randevu Formu -->
+    <section id="randevu" class="section bg-primary-soft">
+        <div class="container appointment-grid">
+            <div>
+                <span class="subtitle">Online Randevu</span>
+                <h2>Gülüşünüzü 3D Olarak Planlayalım</h2>
+                <p>Bilgilerinizi bırakın, ortodonti koordinatörümüz sizi arayarak ön muayene ve dijital tarama randevunuzu oluştursun.</p>
+                <div class="contact-details">
+                    <p><strong>📍 Adres:</strong> Bağdat Caddesi No: 118, Kat: 2</p>
+                    <p><strong>📞 Telefon:</strong> 0 (216) 000 00 00</p>
+                    <p><strong>✉️ E-posta:</strong> randevu@ortholine.com.tr</p>
+                    <p><strong>🕒 Çalışma Saatleri:</strong> Pzt - Cmt: 09:30 - 19:30</p>
+                </div>
+            </div>
+            <form class="appointment-form" id="appointmentForm">
+                <div class="form-group">
+                    <label for="fullName">Adınız Soyadınız *</label>
+                    <input type="text" id="fullName" required placeholder="Örn: Zeynep Yılmaz">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Telefon Numaranız *</label>
+                    <input type="tel" id="phone" required placeholder="05XX XXX XX XX">
+                </div>
+                <div class="form-group">
+                    <label for="treatment">İlgilendiğiniz Yöntem</label>
+                    <select id="treatment">
+                        <option value="Şeffaf Plak (Invisalign)">Şeffaf Plak (Invisalign)</option>
+                        <option value="Porselen / Safir Braket">Porselen / Safir Braket</option>
+                        <option value="Metal Braket">Metal Braket</option>
+                        <option value="Lingual (İçten) Ortodonti">Lingual (İçten) Ortodonti</option>
+                        <option value="Çocuk Ortodontisi">Çocuk Ortodontisi (7-14 Yaş)</option>
+                        <option value="Genel Ortodonti Muayenesi">Genel Ortodonti Muayenesi</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="date">Tercih Edilen Tarih</label>
+                    <input type="date" id="date">
+                </div>
+                <button type="submit" class="btn btn-primary full-width">Randevu Talebi Oluştur</button>
+                <p id="formMessage" class="form-message"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 OrthoLine Ortodonti ve Şeffaf Plak Polikliniği. Tüm hakları saklıdır.</p>
+            <p class="disclaimer">Bu web sitesindeki içerikler bilgilendirme amaçlıdır, tıbbi tanı ve tedavi yerine geçmez.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
